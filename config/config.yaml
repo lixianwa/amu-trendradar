@@ -136,10 +136,85 @@ rss:
       url: "http://www.ruanyifeng.com/blog/atom.xml"
       enabled: false                  # 禁用
       # max_age_days: 3               # 示例：推送 3 天内的文章（更新较慢的博客）
-     
+
     - id: "yahoo-finance"
       name: "雅虎财经"
       url: "https://finance.yahoo.com/news/rssindex"
+
+    # ── 以下为 2026-12-06 OPML（X_Ai_Meme_Feeds_Opml.txt）导入，共 19 条 ──
+    # OPML 的 Hacker News 与上方 hacker-news 重复，不再重复添加。
+    # 全局新鲜度为 1 天，更新慢 / 热帖会滞留的源单独放宽 max_age_days。
+
+    # 大模型与 Agent 一线社区
+    - id: "linuxdo-daily"
+      name: "LINUX DO - 每日热门"
+      url: "https://linux.do/top.rss?period=daily"
+    - id: "linuxdo-hot"
+      name: "LINUX DO - 实时趋势"
+      url: "https://linux.do/hot.rss"
+    - id: "v2ex-hot"
+      name: "V2EX - 全站热门"
+      url: "https://www.v2ex.com/index.xml"
+    - id: "github-trending-zh"
+      name: "GitHub Trending（中文日榜 - RSSHub）"
+      url: "https://rsshub.app/github/trending/daily/any/zh"
+    - id: "hf-daily-papers"
+      name: "Hugging Face Daily Papers（RSSHub）"
+      url: "https://rsshub.app/huggingface/daily-papers"
+    - id: "hf-blog"
+      name: "Hugging Face 官方博客"
+      url: "https://huggingface.co/blog/feed.xml"
+      max_age_days: 3
+    - id: "ruanyf-weekly"
+      name: "阮一峰《科技爱好者周刊》"
+      url: "https://github.com/ruanyf/weekly/commits/master.atom"
+      max_age_days: 7
+    - id: "sspai"
+      name: "少数派"
+      url: "https://sspai.com/feed"
+      max_age_days: 3
+
+    # 海外 AI 吃瓜与程序员梗图（Reddit 原生 RSS）
+    - id: "reddit-localllama"
+      name: "Reddit - r/LocalLLaMA"
+      url: "https://www.reddit.com/r/LocalLLaMA/hot/.rss"
+      max_age_days: 3
+    - id: "reddit-singularity"
+      name: "Reddit - r/singularity"
+      url: "https://www.reddit.com/r/singularity/hot/.rss"
+      max_age_days: 3
+    - id: "reddit-claudeai"
+      name: "Reddit - r/ClaudeAI"
+      url: "https://www.reddit.com/r/ClaudeAI/hot/.rss"
+      max_age_days: 3
+    - id: "reddit-openai"
+      name: "Reddit - r/OpenAI"
+      url: "https://www.reddit.com/r/OpenAI/hot/.rss"
+      max_age_days: 3
+    - id: "reddit-programmerhumor"
+      name: "Reddit - r/ProgrammerHumor"
+      url: "https://www.reddit.com/r/ProgrammerHumor/hot/.rss"
+      max_age_days: 3
+    - id: "reddit-memes"
+      name: "Reddit - r/memes"
+      url: "https://www.reddit.com/r/memes/hot/.rss"
+      max_age_days: 3
+
+    # 中文纯沙雕与热榜（RSSHub）
+    - id: "tieba-ruozhiba"
+      name: "百度贴吧 - 弱智吧精品"
+      url: "https://rsshub.app/baidu/tieba/forum/good/%E5%BC%B1%E6%99%BA"
+      max_age_days: 3
+    - id: "jandan-pic"
+      name: "煎蛋网 - 无聊图"
+      url: "https://rsshub.app/jandan/pic"
+      max_age_days: 3
+    - id: "bilibili-hot-rss"
+      name: "哔哩哔哩 - 热搜榜"
+      url: "https://rsshub.app/bilibili/hot-search"
+    - id: "weibo-hot-rss"
+      name: "微博 - 实时热搜"
+      url: "https://rsshub.app/weibo/search/hot"
 
     # 自定义源示例
     # - id: "custom-feed"
